@@ -1,7 +1,7 @@
 import { Core } from "./data.js";
 import "./../lib/canvas-attribute-model-src/canvas-attribute-model-src.js";
 
-export const MODELS_BASE = 'https://star-assets.github.io/models-glb/';
+export const MODELS_BASE = 'https://dist.sc2arcade.com/star-assets/models-glb/';
 
 class ScModel extends Core {
   static get observedAttributes() {

@@ -59,7 +59,7 @@ class ScUnit extends Core {
       div.innerHTML = ''
       let img = document.createElement("img")
       img.className = 'model-render'
-      img.src = `https://star-assets.github.io/models-png/${u.Model.toLowerCase()}.png`
+      img.src = `https://dist.sc2arcade.com/star-assets/models-png/${u.Model.toLowerCase()}.png`
       div.appendChild(img)
     }
 

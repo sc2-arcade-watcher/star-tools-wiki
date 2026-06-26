@@ -1,4 +1,4 @@
-export const ICON_BASE = 'https://star-assets.github.io/buttons-png/';
+export const ICON_BASE = 'https://dist.sc2arcade.com/star-assets/buttons-png/';
 
 class SCIcon extends HTMLElement {
   static get observedAttributes() {
